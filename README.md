@@ -1,158 +1,121 @@
 <div align="center">
 
-<!-- HERO BANNER -->
+<!-- CINEMATIC OBSIDIAN AURORA HERO COCKPIT -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero.svg">
-  <img src="assets/hero.svg" alt="Harsh Bhadoria — Data Analyst, ML &amp; Full Stack Developer" width="100%">
+  <img src="assets/hero.svg" alt="Harsh Bhadoria — Data Analyst, ML &amp; ETL Systems Engineer, Full Stack Developer" width="100%">
 </picture>
 
 <br/>
 
-<!-- ANIMATED TYPING SUBTITLE -->
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=19&duration=3200&pause=800&color=BAE6FD&center=true&vCenter=true&width=950&height=65&repeat=true&lines=Data+Analyst+%E2%80%A2+Machine+Learning+%26+ETL+Pipelines;Medallion+Data+Warehouses+%7C+Star+Schema+%7C+MySQL+%26+PostgreSQL;Python+%E2%80%A2+Pandas+%E2%80%A2+XGBoost+%E2%80%A2+MLflow+%E2%80%A2+Power+BI;ServiceNow+CSA+%E2%80%A2+OCI+2025+Certified+Data+Science;Full+Stack+MERN+Engineering+%E2%80%A2+FastAPI+%E2%80%A2+Docker" alt="Typing Animation" />
+<!-- ANIMATED TYPING TELEMETRY -->
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=18&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=950&height=54&repeat=true&lines=Data+Analyst+%E2%80%A2+ETL+%26+Medallion+Data+Warehouses;95.8%25+Accuracy+ML+Pipelines+%7C+XGBoost+%E2%80%A2+MLflow+%E2%80%A2+KS+Drift+Checks;100K%2B+Rows+Star+Schema+%7C+40%2B+Data+Quality+Rules+%7C+SCD+Types+1+%26+2;ServiceNow+CSA+%E2%80%A2+OCI+2025+Data+Science+%E2%80%A2+MySQL+HeatWave;Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+FastAPI+%E2%80%A2+React+%26+Node.js" alt="Typing Animation" />
 
 <br/>
 
-<!-- QUICK BADGES -->
-<p align="center">
-  <img src="https://img.shields.io/badge/B.Tech-Computer_Science_%26_Engineering-0284C7?style=for-the-badge&labelColor=0D1526" alt="B.Tech Computer Science &amp; Engineering" />
-  <img src="https://img.shields.io/badge/ITM_University_Gwalior-2022--2026-1E3A5F?style=for-the-badge&labelColor=0D1526" alt="ITM University Gwalior" />
-  <img src="https://img.shields.io/badge/Location-Gwalior%2C_MP%2C_India-0284C7?style=for-the-badge&labelColor=0D1526" alt="Location" />
-</p>
-
-<!-- SOCIAL BADGES -->
+<!-- ACTION & UPLINK BAR -->
 <p align="center">
   <a href="https://port-folio-gold-eight-66.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Showcase-0EA5E9?style=for-the-badge&logo=vercel&logoColor=F0F7FF&labelColor=0D1526" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Live_App-22D3EE?style=for-the-badge&logo=vercel&logoColor=05070E&labelColor=0B1120" alt="Live Portfolio" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/harsh-bhadoria-a4aa17328/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Harsh_Bhadoria-0284C7?style=for-the-badge&logo=linkedin&logoColor=F0F7FF" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0B1120" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:harshbhadoria6@gmail.com">
-    <img src="https://img.shields.io/badge/Email-harshbhadoria6%40gmail.com-1E3A5F?style=for-the-badge&logo=gmail&logoColor=F0F7FF" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-harshbhadoria6%40gmail.com-34D399?style=for-the-badge&logo=gmail&logoColor=05070E&labelColor=0B1120" alt="Email" />
+  </a>
+  &nbsp;
+  <a href="https://komarev.com/ghpvc/?username=Harshbhadoria1">
+    <img src="https://komarev.com/ghpvc/?username=Harshbhadoria1&label=VIEWS&style=for-the-badge&color=0284c7" alt="Profile Views" />
   </a>
   &nbsp;
   <a href="https://github.com/Harshbhadoria1">
-    <img src="https://img.shields.io/badge/GitHub-Harshbhadoria1-0D1526?style=for-the-badge&logo=github&logoColor=F0F7FF" alt="GitHub" />
-  </a>
-</p>
-
-<!-- REAL-TIME TELEMETRY COUNTERS -->
-<p align="center">
-  <a href="https://github.com/Harshbhadoria1">
-    <img src="https://komarev.com/ghpvc/?username=Harshbhadoria1&label=PROFILE+VIEWS&style=for-the-badge&color=0284c7" alt="Profile Views" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Harshbhadoria1">
-    <img src="https://img.shields.io/github/followers/Harshbhadoria1?style=for-the-badge&color=0284C7&labelColor=0D1526&logo=github&label=FOLLOWERS" alt="Followers" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Harshbhadoria1?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Public_Projects-1E3A5F?style=for-the-badge&logo=github&logoColor=F0F7FF" alt="Repositories" />
+    <img src="https://img.shields.io/github/followers/Harshbhadoria1?style=for-the-badge&color=8B5CF6&labelColor=0B1120&logo=github&label=FOLLOWERS" alt="Followers" />
   </a>
 </p>
 
 </div>
 
----
+<br/>
 
-### <img src="assets/section-about.svg" alt="About Me" width="100%" />
-
-Hi! I'm **Harsh Bhadoria**, a **Data Analyst, Machine Learning & Full Stack Developer** passionate about transforming raw, high-volume datasets into reliable ETL pipelines, predictive models, and actionable business intelligence.
-
-My core engineering focus spans **Python Data Science** (`Pandas`, `NumPy`, `Scikit-learn`, `XGBoost`, `MLflow`), **SQL Data Warehousing** (Medallion Architecture, Star Schema modeling, Data Quality frameworks in `MySQL` & `PostgreSQL`), **BI & Reporting** (`Power BI`, `Excel`), and **Full Stack Web Engineering** (`React.js`, `Node.js`, `FastAPI`).
-
-- **Education**: Pursuing **B.Tech in Computer Science & Engineering** (Aug 2022 – 2026) at **ITM University, Gwalior, MP** (CGPA: 7.10).
-- **Data Engineering & BI**: Building idempotent Bronze → Silver → Gold ETL pipelines, metadata-driven Data Quality gates, SCD Types 1 & 2 dimensions, and executive Power BI dashboards.
-- **Applied Machine Learning**: Designing modular, schema-validated ML training pipelines with Kolmogorov–Smirnov drift monitoring, `KNNImputer` preprocessing, and MLflow experiment tracking.
-- **Location**: Gwalior, Madhya Pradesh, India.
+<!-- 01 // PROFILE & ENGINEERING DNA -->
+<img src="assets/section-about.svg" alt="About Me &amp; Engineering DNA" width="100%" />
 
 <br/>
 
-**Open To Roles:**
-`Data Analyst` • `Data Engineer` • `Machine Learning Engineer` • `Python & Full Stack Developer`
+> **Computer Science undergraduate at ITM University, Gwalior** specializing in **Data Analytics, SQL Data Warehousing, and Production Machine Learning**, paired with **Full Stack MERN** engineering. I turn messy, large-scale datasets into idempotent ETL pipelines, validated ML models, and decision-ready BI intelligence.
 
 <br/>
 
----
+<div align="center">
+  <img src="assets/dna-card.svg" alt="Engineering DNA &amp; Identity Spec Telemetry" width="100%" />
+</div>
 
-### <img src="assets/section-projects.svg" alt="Featured Projects" width="100%" />
+<br/>
+
+<!-- 02 // FEATURED PRODUCTION SYSTEMS -->
+<img src="assets/section-projects.svg" alt="Featured Production Systems" width="100%" />
+
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### NetShield AI — Phishing Detection
-**End-to-End Production ML Pipeline & Experiment Tracking**
+**End-to-End Production ML Pipeline &amp; Experiment Tracking**
 
-> Modular 4-stage ML training pipeline detecting phishing websites and malicious network traffic with automated schema validation, drift detection, and MLflow tracking.
+<img src="assets/arch-netshield.svg" alt="NetShield AI 4-Stage ML Pipeline" width="100%" />
 
-```
-[ MongoDB Atlas / CSV ] ──> [ KS Drift & Schema Check ]
-                                     │
-         ┌───────────────────────────┴───────────────────────┐
-         ▼                                                   ▼
-[ KNNImputer Transform ]                         [ XGBoost / RF + MLflow ]
-(Artifact Versioning)                            (95.8% Acc • 92.6% AUC)
-```
+<br/><br/>
 
-- **4-Stage Production Pipeline**: Architected modular `Ingestion → Validation → Transformation → Training` components with custom exception handling and structured logging, cutting debugging time by **40%**.
-- **MongoDB Atlas & Drift Gates**: Ingested **10,000+** phishing & network records into MongoDB Atlas (`HarshAI.NetworkData`), validating 31 columns against `schema.yaml` and running `ks_2samp` drift checks.
-- **MLflow Experimentation**: Tracked **15+ runs** across Random Forest, XGBoost, Gradient Boosting, and Logistic Regression, hitting **95.8% accuracy**, **93.1% F1**, and **92.6% AUC** (**+12%** over untuned baseline).
-- **Containerized Delivery**: Packaged reproducible training artifacts (`preprocessing.pkl`, `model.pkl`) with Docker and GitHub Actions CI checks.
+- **Modular 4-Stage Pipeline**: Architected `Ingestion → Validation → Transformation → Training` with custom exception handling and structured logging, cutting debugging time by **40%**.
+- **Schema &amp; Drift Gates**: Ingested **10,000+** phishing/network records in **MongoDB Atlas** (`HarshAI.NetworkData`), validating **31 columns** via `schema.yaml` and running `ks_2samp` drift checks.
+- **MLflow Optimization**: Tracked **15+ runs** across XGBoost, Random Forest, Gradient Boosting &amp; Logistic Regression — achieving **95.8% accuracy**, **93.1% F1**, and **92.6% AUC** (**+12%** over baseline).
+- **Reproducible Packaging**: Exported `preprocessing.pkl` &amp; `model.pkl` inside Docker with GitHub Actions CI.
 
 <br/>
 
-<div>
-  <img src="https://img.shields.io/badge/Python-1E3A5F?style=flat-square&logo=python&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/Scikit--learn-0284C7?style=flat-square&logo=scikitlearn&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/XGBoost-1E3A5F?style=flat-square&logo=python&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/MLflow-0D1526?style=flat-square&logo=mlflow&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/MongoDB_Atlas-0284C7?style=flat-square&logo=mongodb&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/Docker-0D1526?style=flat-square&logo=docker&logoColor=BAE6FD" />
-</div>
+<p>
+  <img src="https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=A78BFA" />
+  <img src="https://img.shields.io/badge/XGBoost-0F172A?style=flat-square&logo=python&logoColor=34D399" />
+  <img src="https://img.shields.io/badge/MLflow-0F172A?style=flat-square&logo=mlflow&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/MongoDB_Atlas-0F172A?style=flat-square&logo=mongodb&logoColor=34D399" />
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=38BDF8" />
+</p>
 
-<br/>
-
-**Repository**: [github.com/Harshbhadoria1/Network_Security](https://github.com/Harshbhadoria1/Network_Security)
+**[Explore Repository → Network_Security](https://github.com/Harshbhadoria1/Network_Security)**
 
 </td>
 <td width="50%" valign="top">
 
 ### Olist SQL Data Warehouse
-**Medallion Architecture, Data Quality & Star Schema Analytics**
+**Medallion Architecture, Data Quality &amp; Star Schema**
 
-> Production SQL Data Warehouse on the Brazilian Olist E-Commerce dataset featuring idempotent incremental ETL, 40+ automated DQ rules, and sub-second analytical views.
+<img src="assets/arch-olist.svg" alt="Olist SQL Medallion Architecture" width="100%" />
 
-```
-[ Olist CSVs ] ──> [ Bronze (Raw) ] ──> [ Silver (DQ + Rejects) ]
-                                                  │
-                                                  ▼
-                 [ 13 Analytical Views ] <── [ Gold Star Schema ]
-                 (RFM • Cohort • KPIs)       (SCD Types 1 & 2)
-```
+<br/><br/>
 
-- **Idempotent Medallion ETL**: Processed **100,000+ e-commerce transactions** in MySQL 8.0+ using `LOAD DATA INFILE` and hash-based `INSERT ... ON DUPLICATE KEY UPDATE` for **100% pipeline idempotency**.
-- **Metadata-Driven Data Quality**: Engineered **40+ automated validation rules** (IQR outlier detection, referential integrity), isolating bad records into **7 dedicated reject tables** at a strict **95% accuracy threshold**.
-- **Star Schema & SCD Modeling**: Built conformed dimensions and fact tables using **Slowly Changing Dimensions (SCD Types 1 & 2)** and surrogate keys.
-- **Business Intelligence Views**: Delivered sub-second query execution across **13 analytical views**, including **RFM customer segmentation** and **cohort retention models**.
+- **Idempotent Medallion ETL**: Processed **100,000+ e-commerce transactions** in **MySQL 8.0+** using `LOAD DATA INFILE` and hash-based `INSERT ... ON DUPLICATE KEY UPDATE` for **100% pipeline idempotency**.
+- **Metadata-Driven Data Quality**: Enforced **40+ automated validation rules** (IQR outlier detection, referential integrity), isolating bad records into **7 dedicated reject tables** at a **95%+ accuracy threshold**.
+- **Star Schema &amp; SCD Modeling**: Designed conformed dimensions and fact tables using **Slowly Changing Dimensions (SCD Types 1 &amp; 2)** and surrogate keys.
+- **Sub-Second BI Views**: Delivered **13 analytical views** powering **RFM segmentation** and **cohort retention models**.
 
 <br/>
 
-<div>
-  <img src="https://img.shields.io/badge/MySQL_8.0+-1E3A5F?style=flat-square&logo=mysql&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/Medallion_ETL-0284C7?style=flat-square&logo=databricks&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/Star_Schema-1E3A5F?style=flat-square&logo=postgresql&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/SCD_Type_1_%26_2-0D1526?style=flat-square&logo=mysql&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/Data_Quality-0284C7?style=flat-square&logo=checkmarx&logoColor=BAE6FD" />
-</div>
+<p>
+  <img src="https://img.shields.io/badge/MySQL_8.0+-0F172A?style=flat-square&logo=mysql&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Medallion_ETL-0F172A?style=flat-square&logo=databricks&logoColor=FBBF24" />
+  <img src="https://img.shields.io/badge/Star_Schema-0F172A?style=flat-square&logo=postgresql&logoColor=A78BFA" />
+  <img src="https://img.shields.io/badge/SCD_1_%26_2-0F172A?style=flat-square&logo=mysql&logoColor=34D399" />
+  <img src="https://img.shields.io/badge/DQ_Framework-0F172A?style=flat-square&logo=checkmarx&logoColor=22D3EE" />
+</p>
 
-<br/>
-
-**Repository**: [github.com/Harshbhadoria1/Olist_datawarehouse](https://github.com/Harshbhadoria1/Olist_datawarehouse)
+**[Explore Repository → Olist_datawarehouse](https://github.com/Harshbhadoria1/Olist_datawarehouse)**
 
 </td>
 </tr>
@@ -160,41 +123,37 @@ My core engineering focus spans **Python Data Science** (`Pandas`, `NumPy`, `Sci
 <td width="50%" valign="top">
 
 ### Interactive Developer Portfolio
-**Liquid Glassmorphism UI, Aurora Canvas & ML Playground**
+**Liquid Glassmorphism UI · Aurora Canvas · ML Sandbox**
 
-- Built a responsive portfolio with **React 19, TypeScript, Tailwind CSS, Motion, and Express.js**, featuring a Silk Aurora canvas, interactive ML epoch simulator, playable PySnake arcade, and direct Gmail relay.
-- Deployed live on Vercel with a custom LaTeX-styled resume viewer and PDF export.
+- Built with **React 19, TypeScript, Tailwind CSS, Motion, and Express.js**, featuring an interactive Neural Constellation canvas, ML Epoch simulator, playable PySnake arcade, and Express-to-Gmail relay.
+- Live on Vercel with an integrated LaTeX-styled resume viewer and PDF download.
 
-<div>
-  <img src="https://img.shields.io/badge/React_19-1E3A5F?style=flat-square&logo=react&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/TypeScript-0284C7?style=flat-square&logo=typescript&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-1E3A5F?style=flat-square&logo=tailwindcss&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/Express.js-0D1526?style=flat-square&logo=express&logoColor=BAE6FD" />
-</div>
+<p>
+  <img src="https://img.shields.io/badge/React_19-0F172A?style=flat-square&logo=react&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Express.js-0F172A?style=flat-square&logo=express&logoColor=A78BFA" />
+</p>
 
-<br/>
-
-**Live**: [port-folio-gold-eight-66.vercel.app](https://port-folio-gold-eight-66.vercel.app) &nbsp;|&nbsp; **Repo**: [PortFolio](https://github.com/Harshbhadoria1/PortFolio)
+**[Live Demo → port-folio-gold-eight-66.vercel.app](https://port-folio-gold-eight-66.vercel.app)** &nbsp;|&nbsp; **[Source → PortFolio](https://github.com/Harshbhadoria1/PortFolio)**
 
 </td>
 <td width="50%" valign="top">
 
 ### Planify — Event Management System
-**Full Stack MERN Campus & Club Event Platform**
+**Full Stack MERN Campus &amp; Club Event Platform**
 
-- Developed a full-stack **MERN** web application tailored for college and club event discovery, online registrations, booking management, and an admin control dashboard.
-- Engineered RESTful Express endpoints backed by Mongoose schemas for event CRUD, user registration flows, and schedule updates.
+- Full-stack **MERN** web application built for college and club event discovery, online bookings, attendee management, and an administrative control panel.
+- Implemented RESTful Express APIs with Mongoose data modeling for event lifecycle CRUD and booking workflows.
 
-<div>
-  <img src="https://img.shields.io/badge/MongoDB-1E3A5F?style=flat-square&logo=mongodb&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/Express.js-0284C7?style=flat-square&logo=express&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/React.js-1E3A5F?style=flat-square&logo=react&logoColor=BAE6FD" />
-  <img src="https://img.shields.io/badge/Node.js-0D1526?style=flat-square&logo=nodedotjs&logoColor=BAE6FD" />
-</div>
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-0F172A?style=flat-square&logo=mongodb&logoColor=34D399" />
+  <img src="https://img.shields.io/badge/Express.js-0F172A?style=flat-square&logo=express&logoColor=A78BFA" />
+  <img src="https://img.shields.io/badge/React.js-0F172A?style=flat-square&logo=react&logoColor=22D3EE" />
+  <img src="https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=34D399" />
+</p>
 
-<br/>
-
-**Repository**: [github.com/Harshbhadoria1/planify](https://github.com/Harshbhadoria1/planify)
+**[Explore Repository → planify](https://github.com/Harshbhadoria1/planify)**
 
 </td>
 </tr>
@@ -202,216 +161,172 @@ My core engineering focus spans **Python Data Science** (`Pandas`, `NumPy`, `Sci
 
 <br/>
 
----
-
-### <img src="assets/section-achievements.svg" alt="Certifications &amp; Credentials" width="100%" />
-
-<table width="100%">
-<tr>
-  <td width="50%" valign="top">
-    <strong>ServiceNow Certified System Administrator (CSA)</strong><br/>
-    <sub>Issued by <strong>ServiceNow</strong> — Enterprise ITIL workflows, configuration &amp; platform administration.</sub>
-  </td>
-  <td width="50%" valign="top">
-    <strong>OCI 2025 Certified Data Science Professional</strong><br/>
-    <sub>Issued by <strong>Oracle</strong> — End-to-end cloud machine learning, model lifecycle &amp; deployment.</sub>
-  </td>
-</tr>
-<tr>
-  <td width="50%" valign="top">
-    <strong>MySQL HeatWave Implementation &amp; Analytics</strong><br/>
-    <sub>Issued by <strong>Oracle</strong> — High-performance relational querying, indexing &amp; analytical acceleration.</sub>
-  </td>
-  <td width="50%" valign="top">
-    <strong>Machine Learning Certification</strong><br/>
-    <sub>Issued by <strong>NPTEL</strong> — Supervised/unsupervised algorithms, optimization &amp; statistical evaluation.</sub>
-  </td>
-</tr>
-</table>
+<!-- 03 // CERTIFICATIONS & CREDENTIALS -->
+<img src="assets/section-achievements.svg" alt="Certifications &amp; Industry Credentials" width="100%" />
 
 <br/>
 
----
-
-### <img src="assets/section-skills.svg" alt="Tech Stack" width="100%" />
-
-#### Visual Overview
-
-<p align="left">
-  <strong>Languages:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,html,css&theme=dark" alt="Languages" />
-</p>
-
-<p align="left">
-  <strong>Machine Learning, APIs &amp; Full Stack:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=sklearn,fastapi,flask,react,nodejs,express,tailwind&theme=dark" alt="ML and Full Stack" />
-</p>
-
-<p align="left">
-  <strong>Databases, Cloud &amp; DevOps:</strong><br/>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github,vscode&theme=dark" alt="Databases and DevOps" />
-</p>
+<div align="center">
+  <img src="assets/certs-wall.svg" alt="Verified Industry Certifications Wall" width="100%" />
+</div>
 
 <br/>
 
-#### Detailed Competencies
-
-<table width="100%">
-<tr>
-  <td width="25%" valign="top"><strong>Languages</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/Python-1E3A5F?style=for-the-badge&logo=python&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/SQL-0284C7?style=for-the-badge&logo=mysql&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/C++-0D1526?style=for-the-badge&logo=cplusplus&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/C-1E3A5F?style=for-the-badge&logo=c&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/JavaScript_%2F_TS-0284C7?style=for-the-badge&logo=typescript&logoColor=BAE6FD" />
-  </td>
-</tr>
-<tr>
-  <td width="25%" valign="top"><strong>Data Analytics &amp; BI</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/Pandas-1E3A5F?style=for-the-badge&logo=pandas&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/NumPy-0284C7?style=for-the-badge&logo=numpy&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Power_BI-0D1526?style=for-the-badge&logo=powerbi&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Microsoft_Excel-1E3A5F?style=for-the-badge&logo=microsoftexcel&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Matplotlib_%26_Seaborn-0284C7?style=for-the-badge&logo=plotly&logoColor=BAE6FD" />
-  </td>
-</tr>
-<tr>
-  <td width="25%" valign="top"><strong>ML, NLP &amp; GenAI</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/Scikit--learn-1E3A5F?style=for-the-badge&logo=scikitlearn&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/XGBoost-0284C7?style=for-the-badge&logo=python&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/MLflow-0D1526?style=for-the-badge&logo=mlflow&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/NLP_%26_Deep_Learning-1E3A5F?style=for-the-badge&logo=pytorch&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Generative_AI-0284C7?style=for-the-badge&logo=googlegemini&logoColor=BAE6FD" />
-  </td>
-</tr>
-<tr>
-  <td width="25%" valign="top"><strong>Web &amp; API Frameworks</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/FastAPI-1E3A5F?style=for-the-badge&logo=fastapi&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Streamlit_%26_Flask-0284C7?style=for-the-badge&logo=streamlit&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/React.js-0D1526?style=for-the-badge&logo=react&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Node.js_%26_Express-1E3A5F?style=for-the-badge&logo=nodedotjs&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-0284C7?style=for-the-badge&logo=tailwindcss&logoColor=BAE6FD" />
-  </td>
-</tr>
-<tr>
-  <td width="25%" valign="top"><strong>Databases &amp; DevOps</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/MySQL_8.0+-1E3A5F?style=for-the-badge&logo=mysql&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/PostgreSQL-0284C7?style=for-the-badge&logo=postgresql&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/MongoDB_Atlas-0D1526?style=for-the-badge&logo=mongodb&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Docker-1E3A5F?style=for-the-badge&logo=docker&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Git_%26_GitHub-0284C7?style=for-the-badge&logo=github&logoColor=BAE6FD" />
-  </td>
-</tr>
-<tr>
-  <td width="25%" valign="top"><strong>Core Fundamentals</strong></td>
-  <td>
-    <code>Medallion Architecture</code> • <code>Star Schema &amp; SCD Types 1/2</code> • <code>ETL &amp; Data Quality</code> • <code>RFM &amp; Cohort Analysis</code> • <code>Data Structures &amp; Algorithms (C++)</code> • <code>MLOps &amp; Drift Detection</code>
-  </td>
-</tr>
-</table>
+<!-- 04 // TECHNICAL ARSENAL -->
+<img src="assets/section-skills.svg" alt="Technical Arsenal" width="100%" />
 
 <br/>
-
----
-
-### <img src="assets/section-focus.svg" alt="Current Focus" width="100%" />
-
-```yaml
-Building & Engineering:
-  - ITSM 360 Analytics Platform: Enterprise ITIL Data Warehouse, XGBoost SLA Breach Predictor & Power BI Suite
-  - End-to-End Medallion SQL Data Warehouses with Metadata-Driven Data Quality Gates
-  - Reproducible ML Pipelines with MLflow Tracking, Schema Validation & Drift Monitoring
-
-Deepening & Mastering:
-  - Advanced SQL Analytics: Window Functions, CTEs, Surrogate Keys & Query Optimization
-  - Predictive Modeling: Hyperparameter Tuning, Feature Engineering & Imbalanced Classification
-  - Executive BI Storytelling: Interactive Power BI Dashboards & KPI Telemetry
-
-Actively Exploring:
-  - Generative AI & RAG Workflows Integrated with Structured Data Pipelines
-  - ServiceNow ITIL Operations Bridged with Modern Data Engineering
-  - Containerized ML Model Serving via FastAPI & Docker
-
-Open To:
-  - Data Analyst & Business Intelligence Roles
-  - Data Engineering & ETL Pipeline Roles
-  - Machine Learning / Python & Full Stack Developer Opportunities
-```
-
-<br/>
-
----
-
-### <img src="assets/section-activity.svg" alt="GitHub Activity" width="100%" />
 
 <div align="center">
 
-<!-- CONTRIBUTION SNAKE ANIMATION & GENUINE HEATMAP -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/github-snake.svg">
-  <img src="https://ghchart.rshah.org/0EA5E9/Harshbhadoria1" alt="Harsh Bhadoria GitHub Contributions Heatmap" width="100%" />
-</picture>
-
-<br/><br/>
-
-<!-- REAL-TIME OBSIDIAN CYAN GITHUB STATISTICS & STREAK -->
-<table border="0" align="center">
-  <tr>
-    <td align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=Harshbhadoria1&show_icons=true&bg_color=060A12&title_color=BAE6FD&text_color=F0F7FF&icon_color=38BDF8&border_color=1E3A5F&include_all_commits=true" alt="Harsh Bhadoria GitHub Stats" height="195" />
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Harshbhadoria1&background=060A12&border=1E3A5F&stroke=38BDF8&ring=0284C7&fire=38BDF8&currStreakNum=F0F7FF&sideNums=BAE6FD&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8" alt="Harsh Bhadoria Streak Stats" height="195" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshbhadoria1&layout=compact&bg_color=060A12&title_color=BAE6FD&text_color=F0F7FF&border_color=1E3A5F" alt="Harsh Bhadoria Top Languages" width="360" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <sub><em>Metrics and contribution telemetry stream live from the GitHub API.</em></sub>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,html,css&theme=dark" alt="Languages" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=sklearn,fastapi,flask,react,nodejs,express,tailwind&theme=dark" alt="ML &amp; Web" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,git,github,vscode&theme=dark" alt="Data &amp; DevOps" />
 </p>
 
 </div>
 
 <br/>
 
----
+<table width="100%">
+<tr>
+  <td width="24%" valign="top"><strong>Languages &amp; Query</strong></td>
+  <td>
+    <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=22D3EE" />
+    <img src="https://img.shields.io/badge/SQL-0F172A?style=for-the-badge&logo=mysql&logoColor=38BDF8" />
+    <img src="https://img.shields.io/badge/C++-0F172A?style=for-the-badge&logo=cplusplus&logoColor=A78BFA" />
+    <img src="https://img.shields.io/badge/C-0F172A?style=for-the-badge&logo=c&logoColor=94A3B8" />
+    <img src="https://img.shields.io/badge/TypeScript_%2F_JS-0F172A?style=for-the-badge&logo=typescript&logoColor=22D3EE" />
+  </td>
+</tr>
+<tr>
+  <td width="24%" valign="top"><strong>Analytics &amp; BI</strong></td>
+  <td>
+    <img src="https://img.shields.io/badge/Pandas-0F172A?style=for-the-badge&logo=pandas&logoColor=22D3EE" />
+    <img src="https://img.shields.io/badge/NumPy-0F172A?style=for-the-badge&logo=numpy&logoColor=38BDF8" />
+    <img src="https://img.shields.io/badge/Power_BI-0F172A?style=for-the-badge&logo=powerbi&logoColor=FBBF24" />
+    <img src="https://img.shields.io/badge/Microsoft_Excel-0F172A?style=for-the-badge&logo=microsoftexcel&logoColor=34D399" />
+    <img src="https://img.shields.io/badge/Matplotlib_%26_Seaborn-0F172A?style=for-the-badge&logo=plotly&logoColor=A78BFA" />
+  </td>
+</tr>
+<tr>
+  <td width="24%" valign="top"><strong>ML, NLP &amp; MLOps</strong></td>
+  <td>
+    <img src="https://img.shields.io/badge/Scikit--learn-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=FBBF24" />
+    <img src="https://img.shields.io/badge/XGBoost-0F172A?style=for-the-badge&logo=python&logoColor=34D399" />
+    <img src="https://img.shields.io/badge/MLflow-0F172A?style=for-the-badge&logo=mlflow&logoColor=22D3EE" />
+    <img src="https://img.shields.io/badge/NLP_%26_Deep_Learning-0F172A?style=for-the-badge&logo=pytorch&logoColor=A78BFA" />
+    <img src="https://img.shields.io/badge/Generative_AI-0F172A?style=for-the-badge&logo=googlegemini&logoColor=22D3EE" />
+  </td>
+</tr>
+<tr>
+  <td width="24%" valign="top"><strong>Full Stack &amp; Data</strong></td>
+  <td>
+    <img src="https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=34D399" />
+    <img src="https://img.shields.io/badge/Streamlit_%26_Flask-0F172A?style=for-the-badge&logo=streamlit&logoColor=22D3EE" />
+    <img src="https://img.shields.io/badge/React_%26_Node.js-0F172A?style=for-the-badge&logo=react&logoColor=22D3EE" />
+    <img src="https://img.shields.io/badge/MySQL_%26_PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8" />
+    <img src="https://img.shields.io/badge/MongoDB_%26_Docker-0F172A?style=for-the-badge&logo=docker&logoColor=22D3EE" />
+  </td>
+</tr>
+</table>
 
-### <img src="assets/section-connect.svg" alt="Connect With Me" width="100%" />
+<br/>
+
+<!-- 05 // ROADMAP -->
+<img src="assets/section-focus.svg" alt="Current Engineering Focus" width="100%" />
+
+<br/>
+
+```yaml
+In Active Development:
+  - ITSM 360 Analytics Platform: Enterprise ITIL Data Warehouse, XGBoost SLA Breach Predictor & Power BI Suite
+  - Bridging ServiceNow CSA Operations with Automated Medallion Data Engineering
+
+Core Engineering Craft:
+  - Idempotent SQL ETL Pipelines, 40+ Rule Data Quality Frameworks & SCD Type 1/2 Star Schemas
+  - Reproducible ML Pipelines with MLflow Experiment Tracking & Kolmogorov-Smirnov Drift Detection
+  - Executive Power BI Dashboards, RFM Customer Segmentation & Cohort Retention Analytics
+
+Open To Opportunities:
+  - Data Analyst • Business Intelligence Analyst
+  - Data Engineer • Analytics Engineer
+  - Machine Learning / Python & Full Stack Developer
+```
+
+<br/>
+
+<!-- 06 // LIVE GITHUB TELEMETRY -->
+<img src="assets/section-activity.svg" alt="Live GitHub Telemetry &amp; Activity" width="100%" />
+
+<br/>
 
 <div align="center">
 
-<!-- CODING & PROFESSIONAL PROFILES -->
+<!-- CONTRIBUTION SNAKE ANIMATION & FALLBACK HEATMAP -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/github-snake.svg">
+  <img src="https://ghchart.rshah.org/22D3EE/Harshbhadoria1" alt="Harsh Bhadoria Contribution Snake" width="100%" />
+</picture>
+
+<br/><br/>
+
+<!-- SELF-GENERATED LIVE TELEMETRY + STREAK CARDS -->
+<table border="0" align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/github-stats.svg" alt="Harsh Bhadoria GitHub Telemetry" width="430" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/top-langs.svg" alt="Harsh Bhadoria Top Languages" width="430" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center" valign="middle">
+      <img src="https://streak-stats.demolab.com/?user=Harshbhadoria1&background=05070E&border=1E293B&stroke=22D3EE&ring=8B5CF6&fire=34D399&currStreakNum=F8FAFC&sideNums=BAE6FD&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B" alt="Harsh Bhadoria Contribution Streak" height="180" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <sub><em>Telemetry cards &amp; contribution snake auto-sync every 12 hours directly via GitHub Actions.</em></sub>
+</p>
+
+</div>
+
+<br/>
+
+<!-- 07 // UPLINK & FOOTER -->
+<img src="assets/section-connect.svg" alt="Connect &amp; Collaborate" width="100%" />
+
+<br/>
+
+<div align="center">
+
 <p align="center">
   <a href="https://port-folio-gold-eight-66.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Harsh_Bhadoria-0EA5E9?style=for-the-badge&logo=vercel&logoColor=F0F7FF&labelColor=0D1526" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Live_Website-22D3EE?style=for-the-badge&logo=vercel&logoColor=05070E&labelColor=0B1120" alt="Portfolio" />
   </a>
   &nbsp;
   <a href="https://github.com/Harshbhadoria1" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Harshbhadoria1-0D1526?style=for-the-badge&logo=github&logoColor=F0F7FF" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Harshbhadoria1-F8FAFC?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0B1120" alt="GitHub" />
   </a>
   &nbsp;
   <a href="https://www.linkedin.com/in/harsh-bhadoria-a4aa17328/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Harsh_Bhadoria-0284C7?style=for-the-badge&logo=linkedin&logoColor=F0F7FF" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Harsh_Bhadoria-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0B1120" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:harshbhadoria6@gmail.com">
-    <img src="https://img.shields.io/badge/Email-harshbhadoria6%40gmail.com-1E3A5F?style=for-the-badge&logo=gmail&logoColor=F0F7FF" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-harshbhadoria6%40gmail.com-34D399?style=for-the-badge&logo=gmail&logoColor=05070E&labelColor=0B1120" alt="Email" />
   </a>
 </p>
+
 <br/>
 
-<!-- MINIMAL ANIMATED SVG FOOTER -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/footer.svg">

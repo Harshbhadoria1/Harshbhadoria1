@@ -1,4 +1,4 @@
-name: Generate GitHub Contribution Snake
+name: Generate Profile Telemetry & Snake
 
 on:
   schedule:
@@ -17,13 +17,23 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+
       - name: Generate Snake Animation
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg?color_snake=#0284C7&color_dots=#EBEDF0,#7DD3FC,#38BDF8,#0284C7,#0D1526
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#BAE6FD&color_dots=#0D1526,#1E3A5F,#0284C7,#38BDF8,#BAE6FD
+            dist/github-snake.svg?color_snake=#0284C7&color_dots=#EBEDF0,#7DD3FC,#22D3EE,#8B5CF6,#0B1120
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#0B1120,#1E293B,#0284C7,#22D3EE,#34D399
+
+      - name: Generate Live GitHub Telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          METRICS_OUT_DIR: dist
+        run: python3 scripts/generate_metrics.py
 
       - name: Deploy to Output Branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

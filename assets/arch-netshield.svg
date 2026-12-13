@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 105" width="100%" height="auto" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <filter id="g1" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+  </style>
+  <rect x="1" y="1" width="438" height="103" rx="10" fill="#070B14" stroke="#1E293B" stroke-width="1" />
+  <text x="14" y="20" class="mono" font-size="9" font-weight="700" fill="#64748B">4-STAGE PRODUCTION ML PIPELINE</text>
+
+  <!-- Connector Paths -->
+  <line x1="94" y1="58" x2="122" y2="58" stroke="#22D3EE" stroke-width="1.5" stroke-opacity="0.5" />
+  <line x1="202" y1="58" x2="230" y2="58" stroke="#8B5CF6" stroke-width="1.5" stroke-opacity="0.5" />
+  <line x1="310" y1="58" x2="338" y2="58" stroke="#34D399" stroke-width="1.5" stroke-opacity="0.5" />
+
+  <!-- Animated Signal Dot -->
+  <circle r="3" fill="#22D3EE" filter="url(#g1)">
+    <animateMotion dur="3.4s" repeatCount="indefinite" path="M 20 58 L 420 58" />
+  </circle>
+
+  <!-- Stage 1 -->
+  <rect x="14" y="36" width="82" height="44" rx="7" fill="#0F172A" stroke="#22D3EE" stroke-width="1" />
+  <text x="55" y="54" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#F8FAFC">MongoDB</text>
+  <text x="55" y="69" text-anchor="middle" class="mono" font-size="8.5" fill="#22D3EE">10K+ Docs</text>
+
+  <!-- Stage 2 -->
+  <rect x="122" y="36" width="82" height="44" rx="7" fill="#0F172A" stroke="#8B5CF6" stroke-width="1" />
+  <text x="163" y="54" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#F8FAFC">Validation</text>
+  <text x="163" y="69" text-anchor="middle" class="mono" font-size="8.5" fill="#A78BFA">KS Drift</text>
+
+  <!-- Stage 3 -->
+  <rect x="230" y="36" width="82" height="44" rx="7" fill="#0F172A" stroke="#0284C7" stroke-width="1" />
+  <text x="271" y="54" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#F8FAFC">KNNImputer</text>
+  <text x="271" y="69" text-anchor="middle" class="mono" font-size="8.5" fill="#38BDF8">Transform</text>
+
+  <!-- Stage 4 -->
+  <rect x="338" y="36" width="88" height="44" rx="7" fill="#0F172A" stroke="#34D399" stroke-width="1" />
+  <text x="382" y="54" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#F8FAFC">XGB + MLflow</text>
+  <text x="382" y="69" text-anchor="middle" class="mono" font-size="8.5" fill="#34D399">95.8% Acc</text>
+</svg>
