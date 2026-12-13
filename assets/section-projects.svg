@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 48" width="100%" height="auto" preserveAspectRatio="xMidYMid meet">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 44" width="100%" height="auto" preserveAspectRatio="xMidYMid meet">
   <defs>
-    <linearGradient id="hdr-line-2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.9" />
-      <stop offset="45%" stop-color="#8B5CF6" stop-opacity="0.6" />
-      <stop offset="100%" stop-color="#0B1120" stop-opacity="0.0" />
+    <linearGradient id="line-grad-projects" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="35%" stop-color="#0284C7" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.0" />
     </linearGradient>
-    <linearGradient id="hdr-bar-2" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#22D3EE" />
-      <stop offset="100%" stop-color="#8B5CF6" />
+    <linearGradient id="bar-grad-projects" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BAE6FD" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0284C7" />
     </linearGradient>
   </defs>
   <style>
-    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 19px; font-weight: 700; fill: #F8FAFC; letter-spacing: 0.4px; }
-    .tag { font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #A78BFA; letter-spacing: 1px; }
+    .sec-title-projects { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif; font-size: 19px; font-weight: 700; letter-spacing: 0.3px; fill: #F8FAFC; }
   </style>
-  <g transform="translate(4, 24)">
-    <rect x="0" y="-12" width="4.5" height="24" rx="2.25" fill="url(#hdr-bar-2)" />
-    <text x="16" y="6" class="title">Featured Production Systems</text>
-    <line x1="295" y1="0" x2="800" y2="0" stroke="url(#hdr-line-2)" stroke-width="1.5" stroke-linecap="round" />
-    <text x="952" y="4" text-anchor="end" class="tag">02 // ARCHITECTURE</text>
+  <g transform="translate(8, 22)">
+    <rect x="0" y="-11" width="4.5" height="22" rx="2.25" fill="url(#bar-grad-projects)" />
+    <text x="16" y="6" class="sec-title-projects">Featured Projects</text>
+    <line x1="200" y1="0" x2="905" y2="0" stroke="url(#line-grad-projects)" stroke-width="1.5" stroke-linecap="round" />
+    <circle cx="905" cy="0" r="2" fill="#0284C7" />
   </g>
 </svg>

@@ -1,8 +1,7 @@
-name: Update Profile Telemetry & Snake
+name: Generate GitHub Contribution Snake & Stats
 
 on:
   schedule:
-    # Run every 12 hours
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
@@ -10,7 +9,10 @@ on:
       - main
       - master
     paths-ignore:
-      - "assets/generated/**"
+      - "assets/github-snake.svg"
+      - "assets/github-snake-dark.svg"
+      - "assets/github-stats.svg"
+      - "assets/top-langs.svg"
 
 permissions:
   contents: write
@@ -22,21 +24,29 @@ jobs:
       - name: Checkout main
         uses: actions/checkout@v4
 
-      - name: Generate Contribution Snake & Telemetry SVGs
+      - name: Generate Snake Animation
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/github-snake.svg?color_snake=#0284C7&color_dots=#EBEDF0,#BAE6FD,#38BDF8,#0284C7,#1E3A5F
+            assets/github-snake-dark.svg?palette=github-dark&color_snake=#BAE6FD&color_dots=#0F172A,#1E3A5F,#0284C7,#38BDF8,#BAE6FD
+
+      - name: Generate GitHub Stats & Languages SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-          METRICS_OUT_DIR: assets/generated
+          METRICS_OUT_DIR: assets
         run: python3 scripts/generate_metrics.py
 
-      - name: Commit updated telemetry SVGs
+      - name: Commit updated assets to main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/generated/
+          git add assets/github-snake.svg assets/github-snake-dark.svg assets/github-stats.svg assets/top-langs.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh live contribution snake and telemetry SVGs"
+            git commit -m "chore: update contribution snake and stats SVGs"
             git push
           else
-            echo "No telemetry changes to commit."
+            echo "No asset updates needed."
           fi

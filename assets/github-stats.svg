@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 195" width="460" height="195">
+  <defs>
+    <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 16px; font-weight: 700; fill: #BAE6FD; }
+    .label { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 13px; font-weight: 600; fill: #CBD5E1; }
+    .val { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 14px; font-weight: 700; fill: #F8FAFC; }
+  </style>
+  <rect x="0.5" y="0.5" width="459" height="194" rx="8" fill="url(#st-bg)" stroke="#1E3A5F" stroke-width="1" />
+  <text x="25" y="34" class="title">Harsh Bhadoria's GitHub Stats</text>
+
+  <g transform="translate(25, 58)">
+    <circle cx="8" cy="8" r="5" fill="#38BDF8" />
+    <text x="24" y="13" class="label">Total Contributions (12M)</text>
+    <text x="410" y="13" text-anchor="end" class="val">11</text>
+  </g>
+  <g transform="translate(25, 92)">
+    <circle cx="8" cy="8" r="5" fill="#0284C7" />
+    <text x="24" y="13" class="label">Public Repositories</text>
+    <text x="410" y="13" text-anchor="end" class="val">7</text>
+  </g>
+  <g transform="translate(25, 126)">
+    <circle cx="8" cy="8" r="5" fill="#BAE6FD" />
+    <text x="24" y="13" class="label">Languages &amp; Tech Used</text>
+    <text x="410" y="13" text-anchor="end" class="val">6</text>
+  </g>
+  <g transform="translate(25, 160)">
+    <circle cx="8" cy="8" r="5" fill="#38BDF8" />
+    <text x="24" y="13" class="label">Followers</text>
+    <text x="410" y="13" text-anchor="end" class="val">1</text>
+  </g>
+</svg>
