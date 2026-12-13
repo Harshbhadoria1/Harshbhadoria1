@@ -16,7 +16,7 @@
   <g transform="translate(25, 58)">
     <circle cx="8" cy="8" r="5" fill="#38BDF8" />
     <text x="24" y="13" class="label">Total Contributions (12M)</text>
-    <text x="410" y="13" text-anchor="end" class="val">11</text>
+    <text x="410" y="13" text-anchor="end" class="val">12</text>
   </g>
   <g transform="translate(25, 92)">
     <circle cx="8" cy="8" r="5" fill="#0284C7" />
