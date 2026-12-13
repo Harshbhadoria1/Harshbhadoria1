@@ -266,34 +266,24 @@ Open To Opportunities:
 
 <div align="center">
 
-<!-- CONTRIBUTION SNAKE ANIMATION & FALLBACK HEATMAP -->
+<!-- CYBER-SNAKE CONTRIBUTION MATRIX -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/github-snake.svg">
-  <img src="https://ghchart.rshah.org/22D3EE/Harshbhadoria1" alt="Harsh Bhadoria Contribution Snake" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/contribution-snake.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/contribution-snake.svg">
+  <img src="assets/generated/contribution-snake.svg" alt="Harsh Bhadoria Contribution Snake" width="100%" />
 </picture>
 
 <br/><br/>
 
-<!-- SELF-GENERATED LIVE TELEMETRY + STREAK CARDS -->
-<table border="0" align="center">
-  <tr>
-    <td align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/github-stats.svg" alt="Harsh Bhadoria GitHub Telemetry" width="430" />
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Harshbhadoria1/Harshbhadoria1/output/top-langs.svg" alt="Harsh Bhadoria Top Languages" width="430" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="middle">
-      <img src="https://streak-stats.demolab.com/?user=Harshbhadoria1&background=05070E&border=1E293B&stroke=22D3EE&ring=8B5CF6&fire=34D399&currStreakNum=F8FAFC&sideNums=BAE6FD&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B" alt="Harsh Bhadoria Contribution Streak" height="180" />
-    </td>
-  </tr>
-</table>
+<!-- UNIFIED BENTO TELEMETRY BOARD -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/telemetry-board.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/generated/telemetry-board.svg">
+  <img src="assets/generated/telemetry-board.svg" alt="Harsh Bhadoria GitHub Telemetry &amp; Language Mix" width="100%" />
+</picture>
 
 <p align="center">
-  <sub><em>Telemetry cards &amp; contribution snake auto-sync every 12 hours directly via GitHub Actions.</em></sub>
+  <sub><em>Contribution snake &amp; telemetry matrix auto-sync every 12 hours via GitHub Actions.</em></sub>
 </p>
 
 </div>

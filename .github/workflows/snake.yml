@@ -1,4 +1,4 @@
-name: Generate Profile Telemetry & Snake
+name: Update Profile Telemetry & Snake
 
 on:
   schedule:
@@ -9,6 +9,8 @@ on:
     branches:
       - main
       - master
+    paths-ignore:
+      - "assets/generated/**"
 
 permissions:
   contents: write
@@ -20,25 +22,21 @@ jobs:
       - name: Checkout main
         uses: actions/checkout@v4
 
-      - name: Generate Snake Animation
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg?color_snake=#0284C7&color_dots=#EBEDF0,#7DD3FC,#22D3EE,#8B5CF6,#0B1120
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#22D3EE&color_dots=#0B1120,#1E293B,#0284C7,#22D3EE,#34D399
-
-      - name: Generate Live GitHub Telemetry SVGs
+      - name: Generate Contribution Snake & Telemetry SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-          METRICS_OUT_DIR: dist
+          METRICS_OUT_DIR: assets/generated
         run: python3 scripts/generate_metrics.py
 
-      - name: Deploy to Output Branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit updated telemetry SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/generated/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh live contribution snake and telemetry SVGs"
+            git push
+          else
+            echo "No telemetry changes to commit."
+          fi
