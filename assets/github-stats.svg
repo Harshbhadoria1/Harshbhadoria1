@@ -4,33 +4,46 @@
       <stop offset="0%" stop-color="#070B14" />
       <stop offset="100%" stop-color="#0F172A" />
     </linearGradient>
+    <linearGradient id="st-brd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E3A5F" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#1E3A5F" />
+    </linearGradient>
   </defs>
   <style>
-    .title { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 16px; font-weight: 700; fill: #BAE6FD; }
-    .label { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 13px; font-weight: 600; fill: #CBD5E1; }
-    .val { font-family: 'Segoe UI', Ubuntu, Sans-Serif; font-size: 14px; font-weight: 700; fill: #F8FAFC; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 15.5px; font-weight: 700; fill: #BAE6FD; }
+    .label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #CBD5E1; }
+    .val { font-family: 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace; font-size: 14px; font-weight: 700; fill: #F8FAFC; }
   </style>
-  <rect x="0.5" y="0.5" width="459" height="194" rx="8" fill="url(#st-bg)" stroke="#1E3A5F" stroke-width="1" />
-  <text x="25" y="34" class="title">Harsh Bhadoria's GitHub Stats</text>
+  <rect x="0.8" y="0.8" width="458.4" height="193.4" rx="12" fill="url(#st-bg)" stroke="url(#st-brd)" stroke-width="1.2" />
+  <circle cx="435" cy="24" r="3.5" fill="#34D399">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <text x="24" y="31" class="title">Harsh Bhadoria's GitHub Stats</text>
+  <line x1="24" y1="44" x2="436" y2="44" stroke="#1E293B" stroke-width="1" />
 
-  <g transform="translate(25, 58)">
-    <circle cx="8" cy="8" r="5" fill="#38BDF8" />
-    <text x="24" y="13" class="label">Total Contributions (12M)</text>
-    <text x="410" y="13" text-anchor="end" class="val">13</text>
+  <g transform="translate(24, 58)">
+    <rect width="412" height="28" rx="6" fill="#0B1120" stroke="#172542" stroke-width="0.8" />
+    <circle cx="14" cy="14" r="4.5" fill="#34D399" />
+    <text x="28" y="18" class="label">Contributions (Last 12 Months)</text>
+    <text x="398" y="19" text-anchor="end" class="val">13</text>
   </g>
-  <g transform="translate(25, 92)">
-    <circle cx="8" cy="8" r="5" fill="#0284C7" />
-    <text x="24" y="13" class="label">Public Repositories</text>
-    <text x="410" y="13" text-anchor="end" class="val">7</text>
+  <g transform="translate(24, 91)">
+    <rect width="412" height="28" rx="6" fill="#0B1120" stroke="#172542" stroke-width="0.8" />
+    <circle cx="14" cy="14" r="4.5" fill="#38BDF8" />
+    <text x="28" y="18" class="label">Public Repositories</text>
+    <text x="398" y="19" text-anchor="end" class="val">7</text>
   </g>
-  <g transform="translate(25, 126)">
-    <circle cx="8" cy="8" r="5" fill="#BAE6FD" />
-    <text x="24" y="13" class="label">Languages &amp; Tech Used</text>
-    <text x="410" y="13" text-anchor="end" class="val">6</text>
+  <g transform="translate(24, 124)">
+    <rect width="412" height="28" rx="6" fill="#0B1120" stroke="#172542" stroke-width="0.8" />
+    <circle cx="14" cy="14" r="4.5" fill="#818CF8" />
+    <text x="28" y="18" class="label">Languages &amp; Stack Footprint</text>
+    <text x="398" y="19" text-anchor="end" class="val">6</text>
   </g>
-  <g transform="translate(25, 160)">
-    <circle cx="8" cy="8" r="5" fill="#38BDF8" />
-    <text x="24" y="13" class="label">Followers</text>
-    <text x="410" y="13" text-anchor="end" class="val">1</text>
+  <g transform="translate(24, 157)">
+    <rect width="412" height="28" rx="6" fill="#0B1120" stroke="#172542" stroke-width="0.8" />
+    <circle cx="14" cy="14" r="4.5" fill="#BAE6FD" />
+    <text x="28" y="18" class="label">GitHub Followers</text>
+    <text x="398" y="19" text-anchor="end" class="val">1</text>
   </g>
 </svg>
