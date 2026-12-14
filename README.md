@@ -155,9 +155,9 @@ My core focus spans **Python Data Science** (`Pandas`, `NumPy`, `Scikit-learn`, 
 <td width="50%" valign="top">
 
 ### Interactive Developer Portfolio
-**Liquid Glassmorphism UI, Aurora Canvas &amp; ML Playground**
+**Data Analytics Showcase, Resume Viewer &amp; Interactive Labs**
 
-- Built a responsive portfolio with **React 19, TypeScript, Tailwind CSS, Motion, and Express.js**, featuring a Silk Aurora canvas, interactive ML epoch simulator, playable PySnake arcade, and Gmail contact relay.
+- Built a responsive portfolio with **React 19, TypeScript, Tailwind CSS, Motion, and Express.js**, featuring a verified certificates wall, interactive ML training tracker, playable PySnake arcade, and Gmail contact relay.
 - Deployed live on Vercel with a custom LaTeX-styled resume viewer and PDF download.
 
 <div>
@@ -273,13 +273,13 @@ My core focus spans **Python Data Science** (`Pandas`, `NumPy`, `Scikit-learn`, 
   </td>
 </tr>
 <tr>
-  <td width="25%" valign="top"><strong>ML, NLP &amp; GenAI</strong></td>
+  <td width="25%" valign="top"><strong>ML, NLP &amp; Deep Learning</strong></td>
   <td>
     <img src="https://img.shields.io/badge/Scikit--learn-1E3A5F?style=for-the-badge&logo=scikitlearn&logoColor=BAE6FD" />
     <img src="https://img.shields.io/badge/XGBoost-0284C7?style=for-the-badge&logo=python&logoColor=BAE6FD" />
     <img src="https://img.shields.io/badge/MLflow-0F172A?style=for-the-badge&logo=mlflow&logoColor=BAE6FD" />
     <img src="https://img.shields.io/badge/NLP_%26_Deep_Learning-1E3A5F?style=for-the-badge&logo=pytorch&logoColor=BAE6FD" />
-    <img src="https://img.shields.io/badge/Generative_AI-0284C7?style=for-the-badge&logo=googlegemini&logoColor=BAE6FD" />
+    <img src="https://img.shields.io/badge/Random_Forest-0284C7?style=for-the-badge&logo=scikitlearn&logoColor=BAE6FD" />
   </td>
 </tr>
 <tr>
