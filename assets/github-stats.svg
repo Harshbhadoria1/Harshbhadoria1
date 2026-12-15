@@ -26,7 +26,7 @@
     <rect width="412" height="28" rx="6" fill="#0B1120" stroke="#172542" stroke-width="0.8" />
     <circle cx="14" cy="14" r="4.5" fill="#34D399" />
     <text x="28" y="18" class="label">Contributions (Last 12 Months)</text>
-    <text x="398" y="19" text-anchor="end" class="val">19</text>
+    <text x="398" y="19" text-anchor="end" class="val">22</text>
   </g>
   <g transform="translate(24, 91)">
     <rect width="412" height="28" rx="6" fill="#0B1120" stroke="#172542" stroke-width="0.8" />
